@@ -1,170 +1,131 @@
+<!-- ───────────────────────────  HERO  ─────────────────────────── -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,45:1c2541,75:3a506b,100:d4a373&height=250&section=header&text=JADHAV&fontSize=64&fontColor=f1e3d3&animation=twinkling&fontAlignY=38&stroke=d4a373&strokeWidth=1&desc=%E2%80%9CA%20true%20warrior%20needs%20no%20sword%E2%80%9D&descSize=20&descAlignY=60&descColor=d4a373"/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=D4A373&center=true&vCenter=true&width=900&lines=Far+to+the+west%2C+beyond+the+end+of+the+sea;Building+full-stack%2C+mobile+%26+AI+products+end+to+end;Forging+a+land+where+no+one+has+to+fight+%E2%80%94+one+commit+at+a+time;Always+open+to+collaboration"/>
+<a href="https://github.com/Adithya-1987">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adithya-1987/Adithya-1987/main/dark_mode.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adithya-1987/Adithya-1987/main/light_mode.svg">
+    <img alt="Adithya Jadhav — profile card" src="https://raw.githubusercontent.com/Adithya-1987/Adithya-1987/main/light_mode.svg" width="900">
+  </picture>
+</a>
 
-  <br/><br/>
+<br><br>
 
-  <a href="https://www.linkedin.com/in/adithyajadhav">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://instagram.com/innocent__jadhav_1907">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="mailto:gugulothadithyajadhav@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=D4A373&center=true&vCenter=true&width=720&lines=Far+to+the+west%2C+beyond+the+end+of+the+sea;Full-stack%2C+mobile+and+AI+%E2%80%94+shipped+end+to+end;One+commit+at+a+time" alt="">
+
+<br>
+
+<a href="https://www.linkedin.com/in/adithyajadhav"><img src="https://img.shields.io/badge/LinkedIn-0b132b?style=flat-square&logo=linkedin&logoColor=d4a373&labelColor=0b132b" height="26" alt="LinkedIn"></a>
+&nbsp;
+<a href="mailto:gugulothadithyajadhav@gmail.com"><img src="https://img.shields.io/badge/Email-0b132b?style=flat-square&logo=gmail&logoColor=d4a373&labelColor=0b132b" height="26" alt="Email"></a>
+&nbsp;
+<a href="https://instagram.com/innocent__jadhav_1907"><img src="https://img.shields.io/badge/Instagram-0b132b?style=flat-square&logo=instagram&logoColor=d4a373&labelColor=0b132b" height="26" alt="Instagram"></a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=Adithya-1987&style=flat-square&color=d4a373&label=visitors" height="26" alt="Profile views">
+
 </div>
 
-<br/>
+<br>
 
-### ⚔️ The Warrior
+<!-- ───────────────────────────  SNAKE  ────────────────────────── -->
+<div align="center">
 
-<table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adithya-1987/Adithya-1987/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adithya-1987/Adithya-1987/output/snake.svg">
+  <img alt="Contribution snake eating my commits" src="https://raw.githubusercontent.com/Adithya-1987/Adithya-1987/output/snake.svg" width="900">
+</picture>
+
+<sub>the snake eats every commit I make — regenerated twice a day by GitHub Actions</sub>
+
+</div>
+
+<br>
+
+<!-- ───────────────────────────  ARSENAL  ──────────────────────── -->
+## Arsenal
+
+<table align="center">
 <tr>
-<td valign="middle">
-
-<ul>
-<li>Building <b>full-stack, mobile, and AI products</b> end-to-end.</li>
-<li>Shipping with <b>React, Next.js, Flutter, Node.js, and FastAPI</b>.</li>
-<li>Exploring <b>machine learning, computer vision, and IoT</b>.</li>
-<li>Open to <b>collaborations, open-source initiatives, and freelance projects</b>.</li>
-</ul>
-
-</td>
-<td valign="top" align="center" width="260">
-<img height="220" src="https://media1.tenor.com/m/3vJr0Dk-QygAAAAd/thorfinn.gif" alt="Thorfinn under the open sky"/>
-<br/>
-<sub><i>"I have no enemies. There is no one I need to fight."</i></sub>
-<br/>
-<sub>— Thorfinn, <b>Vinland Saga</b></sub>
-</td>
-<td valign="top" align="center" width="260">
-<img height="220" src="https://raw.githubusercontent.com/Adithya-1987/Adithya-1987/main/thorfinn2.gif" alt="Thorfinn covering his face"/>
-<br/>
-<sub><i>"I had nothing... but now, I'll build something real."</i></sub>
-<br/>
-<sub>— Thorfinn, <b>Vinland Saga</b></sub>
-</td>
+  <td align="right"><b>Languages</b></td>
+  <td><img src="https://skillicons.dev/icons?i=py,ts,js,java,c&theme=dark" height="40" alt="Python, TypeScript, JavaScript, Java, C"></td>
+</tr>
+<tr>
+  <td align="right"><b>Frontend</b></td>
+  <td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css&theme=dark" height="40" alt="React, Next.js, Vite, Tailwind, HTML, CSS"></td>
+</tr>
+<tr>
+  <td align="right"><b>Mobile</b></td>
+  <td><img src="https://skillicons.dev/icons?i=flutter,dart,react,androidstudio&theme=dark" height="40" alt="Flutter, Dart, React Native, Android Studio"></td>
+</tr>
+<tr>
+  <td align="right"><b>Backend</b></td>
+  <td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,docker&theme=dark" height="40" alt="Node.js, Express, FastAPI, Flask, Docker"></td>
+</tr>
+<tr>
+  <td align="right"><b>Data</b></td>
+  <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase,redis&theme=dark" height="40" alt="PostgreSQL, MySQL, MongoDB, Supabase, Firebase, Redis"></td>
+</tr>
+<tr>
+  <td align="right"><b>AI / ML</b></td>
+  <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" height="40" alt="PyTorch, TensorFlow, OpenCV, scikit-learn"></td>
+</tr>
+<tr>
+  <td align="right"><b>Cloud</b></td>
+  <td><img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,vercel,netlify&theme=dark" height="40" alt="AWS, GCP, Cloudflare, Vercel, Netlify"></td>
+</tr>
+<tr>
+  <td align="right"><b>Craft</b></td>
+  <td><img src="https://skillicons.dev/icons?i=git,figma,unity,godot,arduino,raspberrypi&theme=dark" height="40" alt="Git, Figma, Unity, Godot, Arduino, Raspberry Pi"></td>
 </tr>
 </table>
 
----
+<br>
 
-### 🛡️ Arsenal
+<!-- ───────────────────────────  WORK  ─────────────────────────── -->
+## Voyage Log
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[MED-HUB](https://github.com/Adithya-1987/MED-HUB)** | Healthcare portal — records, appointments, patient flows | TypeScript · React · Supabase |
+| **[Alzheimer Detection](https://github.com/Adithya-1987/Alzheimer-s_Disease_Classification_using_Deep_Learning_Ensemble)** | Deep-learning ensemble classifying MRI scans, served through a web app | Python · PyTorch · OpenCV |
+| **[clarity-scan](https://github.com/Adithya-1987/clarity-scan)** | Scans and surfaces what a document actually says | TypeScript · LLM APIs |
+| **[Docgen](https://github.com/Adithya-1987/Docgen)** | Generates documentation from a codebase, automatically | TypeScript · Node.js |
+| **[Revenue Forecasting Agent](https://github.com/Adithya-1987/Revenue-Forecasting-Under-Uncertainty-Agent)** | Agent that forecasts revenue under uncertainty | TypeScript · AI agents |
+| **[find-my-priest](https://github.com/Adithya-1987/find-my-priest)** | Booking platform connecting people to priests nearby | JavaScript · Node.js |
+
+<br>
+
+<!-- ───────────────────────────  STATS  ────────────────────────── -->
+## Wake Behind the Ship
 
 <div align="center">
 
-**Languages**<br/>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img height="180" src="https://streak-stats.demolab.com?user=Adithya-1987&hide_border=true&background=0D1117&stroke=1F2733&ring=D4A373&fire=D4A373&currStreakLabel=D4A373&sideLabels=C9D1D9&dates=8B949E&currStreakNum=F1E3D3&sideNums=F1E3D3" alt="Commit streak">
 
-<br/><br/>
+<br><br>
 
-**Frontend**<br/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Adithya-1987&theme=github_dark" alt="Repos per language">
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Adithya-1987&theme=github_dark" alt="Most committed language">
 
-<br/><br/>
+<br>
 
-**Mobile**<br/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white"/>
-
-<br/><br/>
-
-**Backend & APIs**<br/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white"/>
-
-<br/><br/>
-
-**Databases**<br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-
-<br/><br/>
-
-**Cloud & Deployment**<br/>
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
-<img src="https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white"/>
-
-<br/><br/>
-
-**AI, ML & Data**<br/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
-
-<br/><br/>
-
-**IoT & Game Dev**<br/>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
-<img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
-<img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white"/>
-
-<br/><br/>
-
-**Design**<br/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white"/>
-<img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white"/>
-
-<br/><br/>
-
-**Dev Tools**<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white"/>
-<img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white"/>
-<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Adithya-1987&theme=github_dark" alt="Profile stats">
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Adithya-1987&theme=github_dark&utcOffset=5.5" alt="Productive time">
 
 </div>
 
----
+<br>
 
-### 🌊 Voyage Log
-
+<!-- ───────────────────────────  CLOSE  ────────────────────────── -->
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Adithya-1987&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=D4A373&icon_color=D4A373&text_color=F1E3D3" height="150" alt="GitHub Stats"/>
-  <img src="https://streak-stats.demolab.com/?user=Adithya-1987&theme=radical&hide_border=true&background=0D1117&ring=D4A373&fire=D4A373&currStreakLabel=D4A373" height="150" alt="Streak Graph"/>
 
-  <br/><br/>
+> *"I have no enemies. There is no one I need to fight."*<br>
+> <sub>— Thorfinn, **Vinland Saga**</sub>
 
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Adithya-1987&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=8E2DE2&text_color=E0D6FF" height="150" alt="Top Languages"/>
-</div>
+<br>
 
----
+**Open to collaborations, open source and freelance work.**<br>
+<sub>Reach me at <a href="mailto:gugulothadithyajadhav@gmail.com">gugulothadithyajadhav@gmail.com</a></sub>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Adithya-1987&icon=0&color=D4A373" alt="Profile views"/>
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4a373,40:3a506b,100:0b132b&height=120&section=footer&reversal=true"/>
 </div>
