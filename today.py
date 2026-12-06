@@ -42,25 +42,48 @@ CONTACT = [
     ("Instagram", "innocent__jadhav_1907"),
 ]
 
-ASCII_ART = r"""
-                  |\
-                  | \
-                  |  \
-                  |   \
-                  |    \
-                  |-----\
-                  |######\
-                  |#######\
-                  |########\
-                  |_________\
-         _________|__________________
-        /\  .  .  .  .  .  .  .  .  /\
-       //                            \\
-      ||    f o r t i t u d i n e    ||
-       \\__________________________ //
-     ~~~~\________________________\/~~~~
-   ~~~~~ ~~~~~~ ~~~~~~~ ~~~~~~ ~~~~~~~~~
-  ~~~~~~~~ ~~~~~ ~~~~~~~ ~~~~~ ~~~~~~~~~~
+ASCII_ART = """
+
+            @@88888@@@@@@@@@@@@@@
+           @8088888@@80@@@@@@@@@@@@@@@@@
+          @08@@@@@@@800880@@@@@@@@@@@@@@@@
+          @@@@@80880G0@@@@@@@@@@@@88@08@@@@
+          @@88@@808GG@@@8008@@@@@@@88@@@@@@@
+          @@@@8088@@@@@@0G0@@@@@@@@@08@80G8@@@
+          8880LC8@888@@@0@88@88@@@@8G@@0CG88@@@@@
+           @@@8@88C1;;i1ifCCGLC08@8GG@GG8@@@@@@@@
+            88@@@Cfi:,,....:tCGGGGCG@8G8@@@@0000@
+             @@@0t;:,,,,,,..,1CCCC088000@@@@088G8
+               @Gfi;,.........:;;f@@@@80@88@@@@8@
+              8@GCLii:,;;ii;::;:::f08@@@8@@@@@@@@
+            0888tf1:t1;;1fL;;;:,:tCf8@@@@@88@@@@
+             8@C;;;fi,1:,;i,:;;;;11L80G8@@808@@
+              8L;:i1..;;,.,,.,:.,:;GL:.:C@@@@
+               f::;i:,,:;:,,,:.,:;1L;::f@@@@
+               L;tt1::,,,,,,...,:1Ct::f@@8@@
+               0;1ti;:;;;i;...,:iLC000@@@88
+                f1i;:,,,,,:..,,:1L8   @@@@
+                0t;:,........,;tC0@
+               0Cf1::,,,,:;1fLCG0GG8
+              G0i;tt1tttfffffffLLG00
+            @GGL,:;;;;::::::;ttttC80G8
+     @    88GG0L,::;::,..,:;ttiiiC0GGG08
+08880800800GGGGGf,,:,,..,,;11;;;i00GGG0008@
+CGG00000G80GGGGLCL;.,...,:iiii;;C0GGGGGG0008
+G00GGGGG00GGCGCLCCCi,,,,:;;;;;;LGCGCCGGGG0008
+0G80GLC00GGGCLfGCCCC1:::;;;;;;LGCCCCCG00000008
+C0880G88GGGGGCG0CtLLCi:;;;;i;tGCGGLCG00000GGGG
+G880G08GGGGGGGGCCLLLfL:::;;:1GG000CC00000GGGGG@
+G80080CCGCCCCCCLLLLCLCt,,,,;LG000GGG0000GGGCCGG
+fCCGC11fLLLfffLLfffLLfL;.,:LCCGGGGGGGGGGGGGCCGf
+,.,;i1tt11111ttffttfLfff,.1LCCCGCCCCGGGGGCCCCCLC
+,,:t1ii1t1iiiii1tt1tLftt;:fLCCCLLLCCCCCCCCCLCGGC
+.,:i,.:,itt1iiii1111fLti11tff11fLLCCCCCLLCLLCGGC
+.,,..,i:,i1iiiiiiiii1fttt1t1i1fffLLLLLLLLLffLGCG
+,,,::1ti;iiii;;iiii111ft1tt1tf1tfffLLLLLfLftCGCG
+,,,.:;:1ftffffttttffLftLfLCLL1111ttffLLffft1GGCG
+..,,,..iGCCLLLfffffffffCLftt1iiiii1ttfffff1f0GL0
+...,,.,1t1111ttfffftt1itLLfff11iiii1tttttttGGLLG
 """.strip("\n").split("\n")
 
 THEMES = {
@@ -72,7 +95,7 @@ THEMES = {
                            art="#8d9db6", add="#1a7f37", dele="#cf222e"),
 }
 
-WIDTH, HEIGHT, LINE_W = 985, 530, 60
+WIDTH, HEIGHT, LINE_W = 1040, 530, 60
 
 
 # ----------------------------------------------------------------- fetching
@@ -184,27 +207,27 @@ def row(y, key, value):
     dots = " " + "." * max(pad - 2, 1) + " " if pad > 2 else " "
     keyed = '<tspan class="text">.</tspan>'.join(
         f'<tspan class="key">{esc(part)}</tspan>' for part in key.split("."))
-    return (f'<tspan x="420" y="{y}"><tspan class="dots">. </tspan>{keyed}'
+    return (f'<tspan x="390" y="{y}"><tspan class="dots">. </tspan>{keyed}'
             f'<tspan class="text">:</tspan><tspan class="dots">{dots}</tspan>'
             f'<tspan class="value">{esc(value)}</tspan></tspan>')
 
 
 def rule(y, label):
     dashes = "-" * max(LINE_W - len(label) - 3, 1)
-    return (f'<tspan x="420" y="{y}"><tspan class="text">- {esc(label)} -'
+    return (f'<tspan x="390" y="{y}"><tspan class="text">- {esc(label)} -'
             f'{dashes}</tspan></tspan>')
 
 
 def build(theme_file, stats):
     t = THEMES[theme_file]
     y = 30
-    out = [f'<tspan x="420" y="{y}"><tspan class="key">{USER_NAME.lower()}</tspan>'
+    out = [f'<tspan x="390" y="{y}"><tspan class="key">{USER_NAME.lower()}</tspan>'
            f'<tspan class="text">@github </tspan>'
            f'<tspan class="text">{"-" * (LINE_W - len(USER_NAME) - 8)}</tspan></tspan>']
     for item in BIO:
         y += 20
         if item is None:
-            out.append(f'<tspan x="420" y="{y}"><tspan class="dots">.</tspan></tspan>')
+            out.append(f'<tspan x="390" y="{y}"><tspan class="dots">.</tspan></tspan>')
             continue
         k, v = item
         out.append(row(y, k, stats["age"] if v is None else v))
@@ -224,14 +247,14 @@ def build(theme_file, stats):
     loc = f'{stats["add"] - stats["dele"]:,}'
     pad = LINE_W - len("Lines of Code") - 2 - len(loc) - 26
     out.append(
-        f'<tspan x="420" y="{y}"><tspan class="dots">. </tspan>'
+        f'<tspan x="390" y="{y}"><tspan class="dots">. </tspan>'
         f'<tspan class="key">Lines of Code</tspan><tspan class="text">:</tspan>'
         f'<tspan class="dots"> {"." * max(pad, 1)} </tspan>'
         f'<tspan class="value">{loc}</tspan><tspan class="text">  ( </tspan>'
         f'<tspan class="add">{stats["add"]:,}++</tspan><tspan class="text">, </tspan>'
         f'<tspan class="del">{stats["dele"]:,}--</tspan><tspan class="text"> )</tspan></tspan>')
 
-    art = "".join(f'<tspan x="15" y="{90 + i * 20}">{esc(l)}</tspan>'
+    art = "".join(f'<tspan x="15" y="{26 + i * 12}">{esc(l)}</tspan>'
                   for i, l in enumerate(ASCII_ART))
 
     return f"""<?xml version='1.0' encoding='UTF-8'?>
@@ -252,7 +275,7 @@ text, tspan {{ white-space: pre; }}
 <rect width="{WIDTH}px" height="{HEIGHT}px" fill="{t['bg']}" rx="16"/>
 <rect x="0.5" y="0.5" width="{WIDTH - 1}px" height="{HEIGHT - 1}px" fill="none"
       stroke="{t['border']}" rx="16"/>
-<text class="art">{art}</text>
+<text class="art" font-size="11px">{art}</text>
 <text class="text">{"".join(out)}</text>
 </svg>
 """
