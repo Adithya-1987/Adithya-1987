@@ -351,7 +351,7 @@ def voyages():
         blurb, bw = text(about_, 36, 76, 23, PARCHMENT)
         stack_, sw = text(built, w - 36, 43, 22, GOLD, anchor="end")
         assert bw < w - 72, f"{title}: description is too wide"
-        svg(f"{name}.svg", w, h,
+        svg(f"log-{name}.svg", w, h,
             f'<rect x="1" y="{top}" width="{w - 2}" height="{bottom - top}" rx="18" fill="#24120a" '
             f'stroke="{WHEAT}" stroke-width="2"/>{line}'
             + t(title, 36, 44, 30, GOLD if i < 4 else PARCHMENT, "display") + blurb + stack_)
