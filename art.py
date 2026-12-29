@@ -318,137 +318,43 @@ def links():
             defs=gradient("rim", [(0, GOLD, 1), (1, EMBER, 1)], 1, 1))
 
 
-def lines(rows, x, y, size, step, fill):
-    return "".join(t(r, x, y + i * step, size, fill) for i, r in enumerate(rows))
-
-
-def halls_scene(w, h):
-    """CampusHub: many halls under one sky, windows lit."""
-    def hall(x, y, k, fill):
-        windows = "".join(f'<rect class="lamp" style="animation-delay:{-(x + i * 37) % 5}s" x="{i}" y="-20" '
-                          f'width="8" height="11" fill="{GOLD}"/>' for i in (18, 40, 62, 84))
-        return (f'<g transform="translate({x} {y}) scale({k})"><path d="M0 0V-26L-10 -24Q8 -62 14 -66'
-                f'Q56 -74 98 -66Q104 -62 122 -24L112 -26V0z" fill="{fill}"/>'
-                f'<path d="M20 -56L6 -82M8 -62L24 -78M92 -56L106 -82M104 -62L88 -78" stroke="{fill}" stroke-width="5"/>'
-                f'{windows}</g>')
-    return (f'<rect width="{w}" height="{h}" fill="url(#sky)"/>'
-            f'<rect width="{w}" height="{h}" filter="url(#cl)" opacity=".6"/>'
-            f'<path d="M0 122Q140 84 270 106T{w} 88V{h}H0z" fill="#8a4516"/>'
-            + hall(196, 122, .62, "#5f2c0f") + hall(292, 116, .55, "#5f2c0f") + hall(396, 116, .62, "#5f2c0f")
-            + f'<path d="M0 132Q200 108 {w} 126V{h}H0z" fill="#3a1a09"/>'
-            + hall(238, 146, .85, "#231107") + hall(362, 150, .95, "#231107"),
-            gradient("sky", [(0, "#a5561c", 1), (.5, GOLD, 1)]) + clouds("cl", UMBER, "0.004 0.02", 12),
-            "@keyframes lamp{50%{opacity:.45}}.lamp{animation:lamp 5s ease-in-out infinite}")
-
-
-def courses_scene(w, h):
-    """Rangefinder: one ship, a fan of possible courses, the expected one brightest."""
-    fan = "".join(f'<path class="course" d="M196 124Q300 {(124 + y) / 2 + 6:.0f} 478 {y}" fill="none" '
-                  f'stroke="{GOLD}" stroke-opacity="{o}" stroke-width="{sw}" stroke-dasharray="7 7"/>'
-                  f'<circle cx="478" cy="{y}" r="{sw + 1.5}" fill="{GOLD}" fill-opacity="{o}"/>'
-                  for y, o, sw in ((22, .7, 1.8), (44, .4, 1.4), (66, 1, 3), (88, .4, 1.4), (108, .7, 1.8)))
-    stars = "".join(f'<circle cx="{x}" cy="{y}" r="1.3" fill="{PARCHMENT}" opacity=".7"/>'
-                    for x, y in ((40, 26), (88, 58), (142, 18), (226, 34), (286, 14), (350, 26), (24, 84), (300, 60)))
-    return (f'<rect width="{w}" height="{h}" fill="url(#sky)"/>{stars}'
-            + wave(122, 5, 80, w, "#2f5a63", 9, h) + fan
-            + f'<g transform="translate(130 116) scale(.78)"><g class="bob">{ship()}</g></g>'
-            + wave(134, 6, 100, w, "#204550", 7, h) + wave(150, 6, 120, w, "#122b34", 5, h),
-            gradient("sky", [(0, "#0e2029", 1), (.6, "#3f6a72", 1)]),
-            WAVE_CSS + ".course{animation:course 1.6s linear infinite}@keyframes course{to{stroke-dashoffset:-14}}")
-
-
-def scan_scene(w, h):
-    """Clarity Scan: the moon as a brain slice, a scan line passing over it."""
-    half = ("M-3 -50C-26 -56 -48 -40 -50 -14C-56 4 -48 34 -28 44C-18 52 -6 50 -3 44z",
-            "M-3 -34C-14 -40 -24 -32 -22 -22C-38 -26 -42 -8 -32 -2C-44 8 -34 24 -22 20C-22 32 -10 36 -3 30",
-            "M-3 -14C-14 -16 -18 -4 -10 0C-18 6 -12 16 -3 13")
-    brain = "".join(f'<path d="{d}"/>' for d in half)
-    peaks = (f'<path d="M0 136L70 78L110 112L168 58L232 122L300 84L360 126L430 72L{w} 118V{h}H0z" fill="#33505c"/>'
-             '<path d="M168 58L194 84L178 94L166 82L148 90L143 81zM430 72L450 87L434 96L424 87L408 92L411 87z'
-             'M70 78L86 92L72 98L54 91z" fill="#e6edec"/>')
-    return (f'<rect width="{w}" height="{h}" fill="url(#sky)"/>'
-            f'<g class="aurora"><path d="M-20 90Q90 20 220 62T{w + 20} 40V-40H-20z" fill="url(#aur)" '
-            f'filter="url(#soft)"/></g>{peaks}'
-            f'<g transform="translate(330 72)"><circle r="82" fill="{GOLD}" opacity=".12"/>'
-            f'<circle r="62" fill="#132a34" stroke="{GOLD}" stroke-width="2"/>'
-            f'<g fill="none" stroke="{GOLD}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">{brain}'
-            f'<g transform="scale(-1 1)">{brain}</g></g>'
-            f'<g clip-path="url(#moon)"><g class="scan"><rect x="-62" y="-13" width="124" height="13" fill="#7fe0b0" opacity=".25"/>'
-            f'<path d="M-62 0H62" stroke="#7fe0b0" stroke-width="2.5"/></g></g></g>',
-            '<clipPath id="moon"><circle r="61"/></clipPath>'
-            + gradient("sky", [(0, "#0e2029", 1), (.7, "#3d5c69", 1)])
-            + gradient("aur", [(0, "#7fd0a8", 0), (.55, "#7fe0b0", .6), (1, "#7fd0a8", 0)])
-            + '<filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>',
-            "@keyframes scan{from{transform:translateY(-44px)}to{transform:translateY(50px)}}"
-            ".scan{animation:scan 3.5s ease-in-out infinite alternate}"
-            "@keyframes aurora{from{opacity:.5}to{opacity:1}}.aurora{animation:aurora 6s infinite alternate}")
-
-
-def carving_scene(w, h):
-    """DocGen: a rune stone that carves its own record, line by line."""
-    rng = random.Random(5)
-    rows = "".join(f'<g class="carve" style="animation-delay:{i * .9:.1f}s">'
-                   f'{spaced(r, 322, 408, 48 + i * 27, 21, GOLD)}</g>'
-                   for i, r in enumerate(("ᛅᛏᛁᚦᛁᛅ", "ᚱᛁᛋᛏᛁ", "ᚱᚢᚾᛅᛦ", "ᚦᛅᛋᛅᛦ")))
-    return (f'<rect width="{w}" height="{h}" fill="url(#sky)"/>'
-            f'<rect width="{w}" height="{h}" filter="url(#cl)" opacity=".65"/>'
-            + wheat(rng, -20, w, 150, 46, "#7d3e15", 130)
-            + f'<path d="M296 170L302 50Q306 12 352 10Q414 6 426 44L436 170z" fill="#2b1a12" stroke="{WHEAT}" '
-              f'stroke-opacity=".6" stroke-width="2"/>{rows}<g class="sway">'
-            + wheat(rng, -20, w, 172, 44, "#2f1608", 110) + "</g>",
-            gradient("sky", [(0, "#7a3a12", 1), (.6, WHEAT, 1)]) + clouds("cl", UMBER, "0.0035 0.02", 31),
-            "@keyframes carve{0%{opacity:.12}12%,80%{opacity:1}100%{opacity:.12}}.carve{animation:carve 8s infinite}"
-            ".sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}"
-            "@keyframes sway{to{transform:skewX(-6deg)}}")
-
-
 WAVE_CSS = """.wave{animation:wave linear infinite}@keyframes wave{to{transform:translateX(var(--l))}}
 .bob{animation:bob 3.5s ease-in-out infinite alternate}
 @keyframes bob{from{transform:translateY(2px) rotate(-2.5deg)}to{transform:translateY(-3px) rotate(2.5deg)}}"""
 
-# file, title, what it does, built with, scene
-FEATURED = [
-    ("campushub", "CampusHub", ["College ERP for MLR Institute of", "Technology, with 17 role-based portals."],
-     "Next.js, TypeScript, Supabase", halls_scene),
-    ("rangefinder", "Rangefinder", ["Turns a sales pipeline into worst,", "expected and best case revenue."],
-     "TypeScript, Python, Supabase", courses_scene),
-    ("clarity-scan", "Clarity Scan", ["Reads a brain MRI and grades", "Alzheimer's across four stages."],
-     "React, FastAPI, Supabase", scan_scene),
-    ("docgen", "DocGen", ["VS Code extension that writes a PDF", "report of every coding session."],
-     "TypeScript, VS Code API", carving_scene),
-]
-# file, rune, title, what it does, built with
-MORE = [
-    ("med-hub", "ᛘ", "MED-HUB", "Prescription reminders", "Next.js, TypeScript"),
-    ("alzheimer", "ᛅ", "Alzheimer Model", "MRI ensemble and API", "Python, FastAPI"),
-    ("find-my-priest", "ᚠ", "Find My Priest", "Book a priest nearby", "Next.js, Supabase"),
+# file, title, what it does, built with. Shown in this order.
+PROJECTS = [
+    ("campushub", "CampusHub", "College ERP for MLR Institute of Technology, with 17 portals",
+     "Next.js, Supabase"),
+    ("rangefinder", "Rangefinder", "Turns a sales pipeline into worst, expected and best case revenue",
+     "TypeScript, Python"),
+    ("clarity-scan", "Clarity Scan", "Reads a brain MRI and grades Alzheimer's across four stages",
+     "React, FastAPI"),
+    ("docgen", "DocGen", "VS Code extension that writes a PDF report of every coding session",
+     "TypeScript"),
+    ("med-hub", "MED-HUB", "Medication manager with prescription scanning and voice reminders",
+     "Next.js, TypeScript"),
+    ("alzheimer", "Alzheimer Model", "Deep-learning ensemble for MRI scans, served as an API",
+     "Python, FastAPI"),
+    ("find-my-priest", "Find My Priest", "Book a priest nearby", "Next.js, Supabase"),
 ]
 
 
 def voyages():
-    w, h = 490, 316
-    for name, title, about_, built, scene in FEATURED:
-        art, defs, css = scene(w, h)
-        body = (f'<g clip-path="url(#c)">{art}<rect width="{w}" height="{h}" fill="url(#floor)"/></g>'
-                f'<rect x=".75" y=".75" width="{w - 1.5}" height="{h - 1.5}" rx="13.5" fill="none" '
-                f'stroke="{WHEAT}" stroke-opacity=".6" stroke-width="1.5"/>'
-                + t(title, 24, 208, 34, PARCHMENT, "display") + lines(about_, 24, 239, 22, 26, PARCHMENT)
-                + t(built, 24, 297, 20, GOLD))
-        svg(f"{name}.svg", w, h, body, css,
-            f'<clipPath id="c"><rect width="{w}" height="{h}" rx="14"/></clipPath>' + defs
-            + gradient("floor", [(.36, SOIL, 0), (.56, SOIL, .95), (1, SOIL, 1)]))
-    w, h = 322, 128
-    for name, rune, title, about_, built in MORE:
+    """One card, cut into a strip per project so that each can be its own link."""
+    w, h = 1000, 100
+    for i, (name, title, about_, built) in enumerate(PROJECTS):
+        first, last = i == 0, i == len(PROJECTS) - 1
+        # The card outline runs past the strip wherever the card continues.
+        top, bottom = (1 if first else -40), (h - 1 if last else h + 40)
+        line = "" if last else f'<path d="M36 {h - .75}H{w - 36}" stroke="{WHEAT}" stroke-opacity=".28" stroke-width="1.5"/>'
+        blurb, bw = text(about_, 36, 76, 23, PARCHMENT)
+        stack_, sw = text(built, w - 36, 43, 22, GOLD, anchor="end")
+        assert bw < w - 72, f"{title}: description is too wide"
         svg(f"{name}.svg", w, h,
-            f'<g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="url(#earth)"/>'
-            f'<rect width="{w}" height="{h}" filter="url(#grain)" opacity=".5"/>'
-            + t(rune, 280, 98, 96, EMBER, "runes", "middle", extra='opacity=".75"') + "</g>"
-            f'<rect x=".75" y=".75" width="{w - 1.5}" height="{h - 1.5}" rx="13.5" fill="none" '
-            f'stroke="{WHEAT}" stroke-opacity=".6" stroke-width="1.5"/>'
-            + t(title, 20, 44, 25, PARCHMENT, "display") + t(about_, 20, 76, 21, PARCHMENT)
-            + t(built, 20, 105, 19, GOLD),
-            defs=f'<clipPath id="c"><rect width="{w}" height="{h}" rx="14"/></clipPath>'
-            + gradient("earth", [(0, "#3a1d0d", 1), (1, SOIL, 1)]) + clouds("grain", "#0c0603", "0.03 0.05", 3))
+            f'<rect x="1" y="{top}" width="{w - 2}" height="{bottom - top}" rx="18" fill="#24120a" '
+            f'stroke="{WHEAT}" stroke-width="2"/>{line}'
+            + t(title, 36, 44, 30, GOLD if i < 4 else PARCHMENT, "display") + blurb + stack_)
     # Section title: a dotted course with the ship under way. Mid-gold reads on light and dark pages.
     title, tw = text("Voyage log", 0, 60, 42, "#c47a22", "display")
     svg("voyage-log.svg", 1000, 84,
