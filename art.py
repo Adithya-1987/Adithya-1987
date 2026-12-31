@@ -7,7 +7,7 @@ Draws the Vinland Saga panels used by README.md into assets/.
 Text is converted to outlines because an SVG shown through <img> cannot load
 web fonts. Edit the words and lists below, then run again.
 hero.webp is built separately from the video: see hero.sh.
-The two small pictures in saga.svg come from tiles.sh; run that first to change them.
+The two small pictures in saga-thorfinn.svg come from tiles.sh; run that first to change them.
 """
 import base64
 import math
@@ -212,7 +212,7 @@ def saga():
 .cols{animation:cols 1.125s steps(9) infinite}@keyframes cols{to{transform:translateX(-2520px)}}
 .rows{animation:rows 9s steps(8) infinite}@keyframes rows{to{transform:translateY(-1504px)}}
 """
-    svg("saga.svg", 1000, 392, body, css, clips + ad)
+    svg("saga-thorfinn.svg", 1000, 392, body, css, clips + ad)
 
 
 def spaced(runes, x0, x1, y, size, fill):

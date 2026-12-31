@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/hero.webp" width="100%" alt="Adithya Jadhav. Full-stack, mobile, AI and ML. Thorfinn from Vinland Saga stands in a wheat field at sunset."></p>
 
-<p align="center"><img src="assets/saga.svg" width="100%" alt="Far to the west, something worth building. Open to collaborations and freelance work. Beside it, Thorfinn in blue ink, and Thorfinn listening to music by a river at sunset."></p>
+<p align="center"><img src="assets/saga-thorfinn.svg" width="100%" alt="Far to the west, something worth building. Open to collaborations and freelance work. Beside it, Thorfinn in blue ink, and Thorfinn listening to music by a river at sunset."></p>
 
 <p align="center"><img src="assets/stack.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, Java, C. Web and mobile: React, Next.js, Tailwind, Flutter, React Native. Servers: Node.js, Express, FastAPI, Flask, Docker. Data: PostgreSQL, MongoDB, Supabase, Firebase, Redis. AI and cloud: PyTorch, TensorFlow, OpenCV, AWS, Google Cloud."></p>
 

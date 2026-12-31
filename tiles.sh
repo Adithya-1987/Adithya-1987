@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds the two small pictures that art.py embeds in saga.svg.
+# Builds the two small pictures that art.py embeds in saga-thorfinn.svg.
 #   ./tiles.sh video.mp4 picture.jpeg
 # The video becomes one 9x8 sheet of 72 frames at 8 fps, which CSS steps
 # through: a video cannot play inside an SVG shown through <img>.
