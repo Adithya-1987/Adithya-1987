@@ -7,7 +7,9 @@ Draws the Vinland Saga panels used by README.md into assets/.
 Text is converted to outlines because an SVG shown through <img> cannot load
 web fonts. Edit the words and lists below, then run again.
 hero.webp is built separately from the video: see hero.sh.
+The two small pictures in saga.svg come from tiles.sh; run that first to change them.
 """
+import base64
 import math
 import random
 import urllib.request
@@ -177,53 +179,24 @@ def ship():
             f'Q76 -40 72 -30Q64 20 0 22Q-64 20 -74 -34z" fill="{SOIL}"/>{shields}')
 
 
-def wave(y, amp, length, w, color, dur, down):
-    d = f"M{-length} {y}" + "".join(
-        f"q{length / 4} {-amp} {length / 2} 0t{length / 2} 0" for _ in range(int(w / length) + 3))
-    return (f'<path class="wave" style="animation-duration:{dur}s;--l:{length}px" '
-            f'd="{d}V{down}H{-length}z" fill="{color}"/>')
+def embed(name):
+    return "data:image/webp;base64," + base64.b64encode((OUT / name).read_bytes()).decode()
 
 
-def sea_tile():
-    w, h = 280, 188
-    body = (f'<rect width="{w}" height="{h}" fill="url(#seasky)"/>'
-            f'<rect width="{w}" height="130" filter="url(#fog)" opacity=".7"/>'
-            + wave(118, 5, 80, w, "#2f5a63", 9, h)
-            + f'<g transform="translate(204 114) scale(.8)"><g class="bob">{ship()}</g></g>'
-            + wave(128, 7, 100, w, "#204550", 7, h) + wave(146, 7, 120, w, "#122b34", 5, h)
-            + t("Always", 20, 40, 25, PARCHMENT, "display")
-            + t("voyaging", 20, 70, 25, PARCHMENT, "display"))
-    defs = (gradient("seasky", [(0, "#16303a", 1), (.5, "#4f7a80", 1), (.68, "#d9b77c", 1)])
-            + clouds("fog", "#12262e", "0.006 0.03", 4))
-    return body, defs
+def video_tile():
+    """The 9x8 frame sheet from tiles.sh, moved one frame at a time by .cols and .rows."""
+    return (f'<g class="rows"><g class="cols"><image width="{280 * 9}" height="{188 * 8}" '
+            f'preserveAspectRatio="none" href="{embed("tile-video.webp")}"/></g></g>')
 
 
-def snow_tile():
-    rng = random.Random(7)
-    w, h = 280, 188
-    flakes = "".join(
-        f'<circle class="flake" style="animation-delay:{-rng.uniform(0, 9):.1f}s;'
-        f'animation-duration:{rng.uniform(6, 10):.1f}s" cx="{rng.uniform(0, w + 40):.0f}" '
-        f'cy="-6" r="{rng.uniform(1, 2.6):.1f}" fill="#fff"/>' for _ in range(34))
-    body = (f'<rect width="{w}" height="{h}" fill="url(#night)"/>'
-            f'<g class="aurora"><path d="M-20 88Q50 34 120 70T300 36V-40H-20z" fill="url(#aur)" filter="url(#soft)"/></g>'
-            f'<path d="M-10 128L44 66L74 98L118 48L166 108L204 72L292 134V188H-10z" fill="#48636f"/>'
-            f'<path d="M44 66L58 81L48 90L40 82L28 85zM118 48L139 74L124 86L114 74L98 82L95 74z'
-            f'M204 72L228 89L212 94L202 88L190 92L188 87z" fill="#e6edec"/>'
-            f'<path d="M-10 140Q70 112 150 132T292 122V188H-10z" fill="#c6d4d5"/>'
-            f'<path d="M-10 160Q90 138 180 154T292 146V188H-10z" fill="#e9efec"/>{flakes}'
-            + t("I have no enemies.", w / 2, 166, 22, SOIL, "display", "middle")
-            )
-    defs = (gradient("night", [(0, "#0e2029", 1), (.75, "#3d5c69", 1)])
-            + gradient("aur", [(0, "#7fd0a8", 0), (.55, "#7fe0b0", .75), (1, "#7fd0a8", 0)])
-            + '<filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>')
-    return body, defs
+def still_tile():
+    return f'<image width="280" height="188" preserveAspectRatio="none" href="{embed("tile-still.webp")}"/>'
 
 
 def saga():
-    """The about scene with two smaller scenes stacked beside it."""
-    (a, ad), (s, sd), (n, nd) = about(), sea_tile(), snow_tile()
-    frames = [(0, 0, 704, 392, a), (720, 0, 280, 188, s), (720, 204, 280, 188, n)]
+    """The about scene with a video and a picture stacked beside it."""
+    a, ad = about()
+    frames = [(0, 0, 704, 392, a), (720, 0, 280, 188, video_tile()), (720, 204, 280, 188, still_tile())]
     body, clips = "", ""
     for i, (x, y, w, h, inner) in enumerate(frames):
         clips += f'<clipPath id="c{i}"><rect width="{w}" height="{h}" rx="14"/></clipPath>'
@@ -236,14 +209,10 @@ def saga():
 .leaf{animation:leaf 10s linear infinite}
 @keyframes leaf{to{transform:translate(-780px,90px)}}
 .caret{animation:caret 1.1s steps(1) infinite}@keyframes caret{50%{opacity:0}}
-.wave{animation:wave linear infinite}@keyframes wave{to{transform:translateX(var(--l))}}
-.bob{animation:bob 3.5s ease-in-out infinite alternate}
-@keyframes bob{from{transform:translateY(2px) rotate(-2.5deg)}to{transform:translateY(-3px) rotate(2.5deg)}}
-.flake{animation:flake linear infinite}@keyframes flake{to{transform:translate(-40px,206px)}}
-.aurora{animation:aurora 6s ease-in-out infinite alternate}
-@keyframes aurora{from{opacity:.55;transform:translateX(-14px)}to{opacity:1;transform:translateX(14px)}}
+.cols{animation:cols 1.125s steps(9) infinite}@keyframes cols{to{transform:translateX(-2520px)}}
+.rows{animation:rows 9s steps(8) infinite}@keyframes rows{to{transform:translateY(-1504px)}}
 """
-    svg("saga.svg", 1000, 392, body, css, clips + ad + sd + nd)
+    svg("saga.svg", 1000, 392, body, css, clips + ad)
 
 
 def spaced(runes, x0, x1, y, size, fill):
